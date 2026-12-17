@@ -1,0 +1,22 @@
+{
+  "name": "hak-cuzdani",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Hak Cüzdanı — Türkiye için 'Plaid for Government Benefits': hane profili, belge cüzdanı, gerekçeli uygunluk ve başvuru dosyası",
+  "scripts": {
+    "serve": "http-server -p 8091 -c-1 --silent .",
+    "test": "npm run test:birim && npm run test:e2e",
+    "test:birim": "node --test tests/*.test.js",
+    "test:e2e": "start-server-and-test serve http://localhost:8091 cy:run",
+    "cy:run": "cypress run",
+    "cy:open": "cypress open",
+    "ekranlar": "start-server-and-test serve http://localhost:8091 cy:ekranlar",
+    "cy:ekranlar": "cypress run --spec cypress/sunum/ekranlar.cy.js --config specPattern=cypress/sunum/*.cy.js,screenshotsFolder=docs/ekranlar,trashAssetsBeforeRuns=false"
+  },
+  "devDependencies": {
+    "cypress": "16.2.1",
+    "http-server": "14.1.1",
+    "start-server-and-test": "3.0.13"
+  }
+}

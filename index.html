@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hak Cüzdanı — belgeni bir kez kanıtla, hakkını kaçırma</title>
+  <meta name="description" content="Hanenizin hangi sosyal yardım ve desteklere uygun olduğunu cihazınızda hesaplar, eksik belgeleri gösterir, başvuru dosyası hazırlar.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230f5e57'/><path d='M8 11h16v12H8z' fill='none' stroke='%23fff' stroke-width='2.4'/><path d='M8 11l3-4h10l3 4' fill='none' stroke='%23fff' stroke-width='2.4'/><circle cx='20' cy='17' r='1.8' fill='%23f4c95d'/></svg>">
+  <link rel="stylesheet" href="src/stil.css">
+</head>
+<body>
+  <header class="ust">
+    <div class="ust-ic">
+      <a class="marka" href="#haklar" aria-label="Hak Cüzdanı ana sayfa">
+        <span class="marka-ikon" aria-hidden="true"></span>
+        <span>Hak Cüzdanı</span>
+      </a>
+      <span class="gizlilik-rozet" title="Verileriniz bu cihazdan çıkmaz">🔒 Veriler yalnızca bu cihazda</span>
+    </div>
+  </header>
+
+  <nav class="sekmeler" aria-label="Bölümler">
+    <a href="#haklar" data-sekme="haklar" data-cy="sekme-haklar"><span aria-hidden="true">◎</span>Haklarım</a>
+    <a href="#hane" data-sekme="hane" data-cy="sekme-hane"><span aria-hidden="true">⌂</span>Hanem</a>
+    <a href="#cuzdan" data-sekme="cuzdan" data-cy="sekme-cuzdan"><span aria-hidden="true">▤</span>Belgeler</a>
+    <a href="#takvim" data-sekme="takvim" data-cy="sekme-takvim"><span aria-hidden="true">◷</span>Takvim</a>
+  </nav>
+
+  <main id="ana" tabindex="-1"></main>
+
+  <dialog id="pencere" aria-labelledby="pencere-baslik"></dialog>
+  <div id="bildirim" role="status" aria-live="polite"></div>
+  <section id="yazdir" aria-hidden="true"></section>
+
+  <footer class="alt">
+    <p>Hak Cüzdanı resmi bir uygulama değildir; ön kontrol yapar. Kesin karar başvurduğunuz kurumundur.
+      Tutarlar ve eşikler <span data-cy="donem"></span> dönemine göredir.</p>
+    <p class="alt-dugmeler">
+      <button type="button" class="baglanti" data-eylem="disa-aktar">Profili dışa aktar (.json)</button>
+      <label class="baglanti">İçe aktar<input type="file" accept="application/json" data-eylem="ice-aktar" hidden></label>
+      <button type="button" class="baglanti tehlike" data-eylem="hepsini-sil" data-cy="hepsini-sil">Tüm verileri sil</button>
+    </p>
+  </footer>
+
+  <script type="module" src="src/arayuz.js"></script>
+</body>
+</html>
