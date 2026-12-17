@@ -8,6 +8,7 @@ dosyasını (dilekçe dahil) hazırlayan bir web uygulaması. Bütün veri kulla
 
 | | |
 |---|---|
+| **Canlı uygulama** | **https://mehmtakif.github.io/hak-cuzdani/** (kurulum gerekmez, telefondan da açılır) |
 | Çalıştır | `npm install && npm run serve` → http://localhost:8091 |
 | Dene | Açılış ekranında **"Örnek haneyle dene"** (kurgusal Yılmaz ailesi) |
 | Test | `npm test` → 60 birim testi + 18 uçtan uca (Cypress) test |
